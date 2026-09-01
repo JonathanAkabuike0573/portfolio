@@ -1,0 +1,22 @@
+@import "tailwindcss";
+
+@theme {
+  --color-bg: #0b0d12;
+  --color-bg-alt: #0f121a;
+  --color-surface: #141822;
+  --color-ink: #f4f6fb;
+  --color-gray: #8d96ac;
+  --color-accent: #4c6fff;
+  --color-accent-soft: #1a2140;
+  --color-border: #232936;
+  --font-sans: "Inter", ui-sans-serif, system-ui, sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, "SFMono-Regular", Menlo, monospace;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  @apply font-sans text-ink bg-bg antialiased;
+}

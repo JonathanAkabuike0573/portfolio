@@ -28,7 +28,9 @@ export default function CodePanel() {
             <span className="text-gray">: </span>
             <span
               className={
-                field.type === "number" ? "text-[#f0a868]" : "text-[#8bd5a0]"
+                field.type === "number"
+                  ? "text-[var(--color-code-number)]"
+                  : "text-[var(--color-code-string)]"
               }
             >
               {field.value}

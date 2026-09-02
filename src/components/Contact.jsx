@@ -17,7 +17,7 @@ export default function Contact() {
           <a
             href="/resume.pdf"
             download
-            className="rounded-lg bg-accent px-6 py-3 text-sm font-semibold text-white transition-transform duration-200 hover:-translate-y-0.5 hover:shadow-lg hover:shadow-accent/20"
+            className="rounded-lg bg-accent-strong px-6 py-3 text-sm font-semibold text-white transition-transform duration-200 hover:-translate-y-0.5 hover:shadow-lg hover:shadow-accent/20"
           >
             Download Resume
           </a>

@@ -21,7 +21,7 @@ export default function Hero() {
         <div className="mt-6 flex flex-wrap items-center justify-center gap-4">
           <a
             href="#projects"
-            className="rounded-lg bg-accent px-6 py-3 text-sm font-semibold text-white transition-transform duration-200 hover:-translate-y-0.5 hover:shadow-lg hover:shadow-accent/20"
+            className="rounded-lg bg-accent-strong px-6 py-3 text-sm font-semibold text-white transition-transform duration-200 hover:-translate-y-0.5 hover:shadow-lg hover:shadow-accent/20"
           >
             View Projects
           </a>

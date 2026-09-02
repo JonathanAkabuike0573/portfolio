@@ -1,4 +1,5 @@
 import { useActiveSection } from "../hooks/useActiveSection";
+import ThemeToggle from "./ThemeToggle";
 
 const links = [
   { id: "about", label: "About" },
@@ -19,22 +20,25 @@ export default function Nav() {
         >
           Jonathan Akabuike
         </a>
-        <ul className="flex items-center gap-3 sm:gap-8">
-          {links.map((link) => (
-            <li key={link.id}>
-              <a
-                href={`#${link.id}`}
-                className={`text-xs sm:text-sm font-medium transition-colors duration-200 ${
-                  activeId === link.id
-                    ? "text-accent"
-                    : "text-gray hover:text-ink"
-                }`}
-              >
-                {link.label}
-              </a>
-            </li>
-          ))}
-        </ul>
+        <div className="flex items-center gap-3 sm:gap-6">
+          <ul className="flex items-center gap-3 sm:gap-8">
+            {links.map((link) => (
+              <li key={link.id}>
+                <a
+                  href={`#${link.id}`}
+                  className={`text-xs sm:text-sm font-medium transition-colors duration-200 ${
+                    activeId === link.id
+                      ? "text-accent"
+                      : "text-gray hover:text-ink"
+                  }`}
+                >
+                  {link.label}
+                </a>
+              </li>
+            ))}
+          </ul>
+          <ThemeToggle />
+        </div>
       </nav>
     </header>
   );

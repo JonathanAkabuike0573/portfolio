@@ -9,7 +9,7 @@ export default function SectionHeading({ eyebrow, title, description }) {
           <h2 className="mt-3 text-3xl font-bold tracking-tight text-ink sm:text-4xl">
             {title}
           </h2>
-          <div className="mt-4 h-1 w-14 rounded-full bg-accent" />
+          <div className="mt-4 h-1 w-14 rounded-full bg-accent-strong" />
         </>
       )}
       {description && (

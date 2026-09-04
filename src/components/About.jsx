@@ -17,11 +17,11 @@ export default function About() {
           foundation in data structures, algorithms, and object-oriented
           design.
         </p>
-        <div className="mt-16 grid grid-cols-1 gap-4 sm:grid-cols-3">
+        <div className="mt-16 flex flex-wrap gap-4">
           {stats.map((stat) => (
             <div
               key={stat.label}
-              className="rounded-2xl border border-border bg-surface px-6 py-8 text-center transition-colors duration-200 hover:border-accent/50"
+              className="rounded-2xl border border-border bg-surface px-10 py-8 text-center transition-colors duration-200 hover:border-accent/50"
             >
               <div className="text-4xl font-bold text-accent">
                 <CountUp value={stat.value} />

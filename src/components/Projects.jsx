@@ -9,7 +9,7 @@ export default function Projects() {
         <SectionHeading
           eyebrow="SELECTED WORK"
           title="My Projects"
-          description="Five projects that trace my path from coursework to production systems."
+          description="Projects that trace my path from coursework to production systems."
         />
         <div className="mt-12 space-y-6">
           {projects.map((project, index) => (
@@ -19,7 +19,7 @@ export default function Projects() {
                   {project.image && (
                     <img
                       src={project.image}
-                      alt={`${project.title} board`}
+                      alt={`${project.title} preview`}
                       className="h-32 w-full rounded-xl object-cover sm:h-28 sm:w-40 sm:shrink-0"
                     />
                   )}
@@ -43,17 +43,53 @@ export default function Projects() {
                         </span>
                       ))}
                     </div>
-                    <p className="mt-4 leading-relaxed text-gray">
-                      {project.description}
-                    </p>
-                    <a
-                      href={project.github}
-                      target="_blank"
-                      rel="noreferrer"
-                      className="mt-4 inline-flex items-center gap-1 text-sm font-semibold text-accent transition-transform duration-200 hover:translate-x-0.5"
-                    >
-                      View on GitHub →
-                    </a>
+                    <div className="mt-4 space-y-3">
+                      {project.description.map((paragraph, i) => (
+                        <p key={i} className="leading-relaxed text-gray">
+                          {paragraph}
+                        </p>
+                      ))}
+                    </div>
+                    <div className="mt-4 flex flex-wrap gap-x-6 gap-y-2">
+                      <a
+                        href={project.github}
+                        target="_blank"
+                        rel="noreferrer"
+                        className="inline-flex items-center gap-1 text-sm font-semibold text-accent transition-transform duration-200 hover:translate-x-0.5"
+                      >
+                        View on GitHub →
+                      </a>
+                      {project.live && (
+                        <a
+                          href={project.live}
+                          target="_blank"
+                          rel="noreferrer"
+                          className="inline-flex items-center gap-1 text-sm font-semibold text-accent transition-transform duration-200 hover:translate-x-0.5"
+                        >
+                          View Website →
+                        </a>
+                      )}
+                      {project.linkedin && (
+                        <a
+                          href={project.linkedin}
+                          target="_blank"
+                          rel="noreferrer"
+                          className="inline-flex items-center gap-1 text-sm font-semibold text-accent transition-transform duration-200 hover:translate-x-0.5"
+                        >
+                          View LinkedIn Post →
+                        </a>
+                      )}
+                      {project.video && (
+                        <a
+                          href={project.video}
+                          target="_blank"
+                          rel="noreferrer"
+                          className="inline-flex items-center gap-1 text-sm font-semibold text-accent transition-transform duration-200 hover:translate-x-0.5"
+                        >
+                          Watch Demo →
+                        </a>
+                      )}
+                    </div>
                   </div>
                 </div>
               </article>

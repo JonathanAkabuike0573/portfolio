@@ -44,6 +44,16 @@ export const projects = [
     image: "https://raw.githubusercontent.com/JonathanAkabuike0573/ESki/main/eski-board.png",
   },
   {
+    title: "ApplianceController",
+    date: "Nov 2026",
+    tags: ["C++", "ATmega328P", "Arduino Uno", "State Machine"],
+    description: [
+      "A C++ microwave controller for an ATmega328P (Arduino Uno) training board, built around a five-state machine (idle, ready, running, paused, complete). Joystick ADC input sets the cook time and motor PWM, debounced switches handle start, pause and cancel, and a buzzer and I2C 14-segment display give feedback.",
+      "Timing runs on nonblocking, millis()-based scheduling so inputs keep being read during a countdown. A door-open interlock shuts the motor down immediately and requires an explicit restart, and the start, pause, cancel and countdown transitions were checked on hardware. Declarations and implementation are split into .h and .cpp files.",
+    ],
+    github: "https://github.com/JonathanAkabuike0573/ApplianceController",
+  },
+  {
     title: "LIFE Environmental Solutions",
     date: "Sep 2025 – Dec 2025",
     tags: ["Java", "Android SDK", "MVVM", "Espresso/JUnit"],
@@ -100,6 +110,11 @@ export const skillGroups = [
 ];
 
 export const stats = [{ value: 2026, suffix: "", label: "Grad Year" }];
+
+export const resume = {
+  href: `${import.meta.env.BASE_URL}resume.pdf`,
+  filename: "Jonathan_Akabuike_Resume.pdf",
+};
 
 export const contact = {
   email: "Jonathanoluchi000@gmail.com",

@@ -4,7 +4,7 @@ const fields = [
   { key: "school", value: '"Humber College"', type: "string" },
   { key: "gradYear", value: "2026", type: "number" },
   { key: "focus", value: '"full-stack & distributed systems"', type: "string" },
-  { key: "status", value: '"open to new grad roles"', type: "string" },
+  { key: "status", value: '"open to new roles"', type: "string" },
 ];
 
 export default function CodePanel() {

@@ -1,4 +1,4 @@
-import { contact } from "../data/projects";
+import { contact, resume } from "../data/projects";
 import CodePanel from "./CodePanel";
 
 export default function Hero() {
@@ -12,13 +12,11 @@ export default function Hero() {
           Building full-stack and distributed systems.
         </h1>
         <p className="mt-6 text-lg leading-relaxed text-gray">
-          Toronto-based new grad shipping production apps across React, Firebase,
-          Python, and Android, from cloud pipelines to full-stack platforms.
+          Toronto-based developer shipping production apps across React,
+          Firebase, Python, and Android, from cloud pipelines to full-stack
+          platforms.
         </p>
-        <p className="mt-10 text-sm font-semibold tracking-widest text-accent">
-          COMPUTER ENGINEERING TECHNOLOGY GRAD
-        </p>
-        <div className="mt-6 flex flex-wrap items-center justify-center gap-4">
+        <div className="mt-10 flex flex-wrap items-center justify-center gap-4">
           <a
             href="#projects"
             className="rounded-lg bg-accent-strong px-6 py-3 text-sm font-semibold text-white transition-transform duration-200 hover:-translate-y-0.5 hover:shadow-lg hover:shadow-accent/20"
@@ -34,8 +32,8 @@ export default function Hero() {
             GitHub
           </a>
           <a
-            href="/resume.pdf"
-            download
+            href={resume.href}
+            download={resume.filename}
             className="rounded-lg border border-border px-6 py-3 text-sm font-semibold text-ink transition-colors duration-200 hover:border-accent hover:text-accent"
           >
             Resume

@@ -51,14 +51,20 @@ export default function Projects() {
                       ))}
                     </div>
                     <div className="mt-4 flex flex-wrap gap-x-6 gap-y-2">
-                      <a
-                        href={project.github}
-                        target="_blank"
-                        rel="noreferrer"
-                        className="inline-flex items-center gap-1 text-sm font-semibold text-accent transition-transform duration-200 hover:translate-x-0.5"
-                      >
-                        View on GitHub →
-                      </a>
+                      {project.githubPrivate ? (
+                        <span className="inline-flex items-center text-sm text-gray">
+                          Private repository
+                        </span>
+                      ) : (
+                        <a
+                          href={project.github}
+                          target="_blank"
+                          rel="noreferrer"
+                          className="inline-flex items-center gap-1 text-sm font-semibold text-accent transition-transform duration-200 hover:translate-x-0.5"
+                        >
+                          View on GitHub →
+                        </a>
+                      )}
                       {project.live && (
                         <a
                           href={project.live}

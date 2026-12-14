@@ -8,6 +8,7 @@ export const projects = [
       "The Android client is primarily Kotlin, with Java in the legacy data layer, following an MVVM and Repository pattern on top of Firebase Authentication and Firestore to turn each sensor write into a live update on the client's monitoring dashboard.",
     ],
     github: "https://github.com/jacobokyere4517/SmartSpaceDevice",
+    githubPrivate: true,
     linkedin: "https://www.linkedin.com/posts/jonathan-akabuike-591a7b2a4_iot-embeddedsystems-mobiledevelopment-ugcPost-7454994429314084864-qNJ5/",
   },
   {
@@ -19,6 +20,7 @@ export const projects = [
       "Enforces a three-tier role system (member, admin, owner) at the middleware layer, closed a privilege-escalation gap in the original role-check logic, and stores event photos and videos via Cloudinary and S3, having migrated the app off an early JSON-file prototype onto its current MySQL schema.",
     ],
     github: "https://github.com/JonathanAkabuike0573/LogosArchives",
+    githubPrivate: true,
     live: "https://logosarchive.online/",
   },
   {
@@ -30,6 +32,7 @@ export const projects = [
       "Customer flows cover browsing, cart, checkout, and order confirmation, while a separate admin panel, with its own authentication context, manages products, users, and a 6-stage order pipeline through a live dashboard.",
     ],
     github: "https://github.com/JonathanAkabuike0573/muna-collection",
+    githubPrivate: true,
     live: "https://munacollection.web.app",
   },
   {
@@ -72,7 +75,7 @@ export const projects = [
       "The Edge TPU offloads inference from the Pi's CPU, boosting both FPS and tracking accuracy. The project grew into a voice-controlled build with squat and bicep-curl modes and output on a Raspberry Pi Sense HAT's LED matrix, removing the need for a keyboard or monitor entirely.",
     ],
     github: "https://github.com/JonathanAkabuike0573/ai-pose-detection",
-    video: "https://github.com/JonathanAkabuike0573/ai-pose-detection/blob/main/assets/demo.mp4",
+    video: "https://youtube.com/shorts/6QakjgiSpf8",
     image: "https://raw.githubusercontent.com/JonathanAkabuike0573/ai-pose-detection/main/assets/screenshot.png",
   },
 ];

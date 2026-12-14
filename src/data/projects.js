@@ -37,10 +37,10 @@ export const projects = [
   },
   {
     title: "ESki",
-    date: "Real-Time Systems course · Solo",
+    date: "Sep 2025 – Dec 2025",
     tags: ["C++", "FreeRTOS", "Embedded (RP2040)"],
     description: [
-      "A FreeRTOS electric scooter simulator running on a custom RP2040-based board, coordinating ten concurrent tasks: joystick input, servo-based steering, dual-direction PWM throttle, a counting-semaphore-modeled battery charge, hazard lights, NeoPixel turn signals, an SSD1315 OLED display, and a piezo buzzer.",
+      "Built solo over a dedicated project semester for a Real-Time Systems course: a FreeRTOS electric scooter simulator running on a custom RP2040-based board, coordinating ten concurrent tasks: joystick input, servo-based steering, dual-direction PWM throttle, a counting-semaphore-modeled battery charge, hazard lights, NeoPixel turn signals, an SSD1315 OLED display, and a piezo buzzer.",
       "An ISR-driven autopilot feature records up to 1000 joystick samples into a queue and replays them through the same input mailbox the live joystick feeds, reproducing an exact driving sequence without touching the controls. Tasks communicate through mutex-protected overwrite mailboxes, counting semaphores, and critical sections rather than shared flags or polling.",
     ],
     github: "https://github.com/JonathanAkabuike0573/ESki",

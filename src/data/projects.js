@@ -10,6 +10,7 @@ export const projects = [
     github: "https://github.com/jacobokyere4517/SmartSpaceDevice",
     githubPrivate: true,
     linkedin: "https://www.linkedin.com/posts/jonathan-akabuike-591a7b2a4_iot-embeddedsystems-mobiledevelopment-ugcPost-7454994429314084864-qNJ5/",
+    video: "https://www.youtube.com/watch?v=yiFq8SxyICw",
   },
   {
     title: "LogosArchive",
